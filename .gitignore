@@ -1,0 +1,4 @@
+.DS_Store
+*.gguf
+ollama_blobs/
+.build/
